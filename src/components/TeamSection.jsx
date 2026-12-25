@@ -9,16 +9,16 @@ const BASE = import.meta.env.BASE_URL;
 
 const TEAM_MEMBERS = [
   {
-    name: 'Chinedu Okafor',
+    name: 'Jennifer Tyogyer Salem',
     role: 'Co-Founder & Chief Executive Officer',
     bio: 'Leads strategy and commercial partnerships across Nigeria’s wholesale food corridors and institutional buyers.',
-    image: `${BASE}images/team-chinedu.jpg`,
+    image: `${BASE}images/team-amina.jpg`,
   },
   {
-    name: 'Amina Bello',
+    name: 'Chinedu Okafor',
     role: 'Co-Founder & Head of Predictive Intelligence',
     bio: 'Directs time-series forecasting, seasonal demand modeling, and anomaly detection systems.',
-    image: `${BASE}images/team-amina.jpg`,
+    image: `${BASE}images/team-chinedu.jpg`,
   },
   {
     name: 'Tunde Adeyemi',
