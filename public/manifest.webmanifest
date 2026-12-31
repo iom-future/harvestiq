@@ -1,0 +1,16 @@
+{
+  "name": "HarvestIQ | AI-Powered Food Supply Intelligence",
+  "short_name": "HarvestIQ",
+  "description": "HarvestIQ turns fragmented food supply-chain data into actionable intelligence to forecast demand, spot shortages, and manage surplus across Nigeria.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0A0D12",
+  "theme_color": "#0A0D12",
+  "icons": [
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

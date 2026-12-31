@@ -2,22 +2,187 @@
 <html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <link rel="apple-touch-icon" href="%BASE_URL%favicon.svg" />
+    <link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="%BASE_URL%sitemap.xml" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+    <meta name="theme-color" content="#0A0D12" />
+
+    <!-- Primary SEO Meta Tags -->
+    <title>HarvestIQ | AI-Powered Food Supply Intelligence</title>
+    <meta name="title" content="HarvestIQ | AI-Powered Food Supply Intelligence" />
     <meta
       name="description"
-      content="HarvestIQ — AI-powered food supply intelligence platform. See the supply before it moves."
+      content="HarvestIQ turns fragmented food supply-chain data into actionable intelligence to forecast demand, spot shortages, and manage surplus across Nigeria."
     />
-    <title>HarvestIQ — See the Supply Before It Moves</title>
+    <meta
+      name="keywords"
+      content="HarvestIQ, food supply intelligence, agricultural supply chain, demand forecasting, food logistics Nigeria, fresh produce wholesale, post-harvest loss reduction, Kano, Kano State, Nigeria agritech, commodity price intelligence"
+    />
+    <meta name="author" content="HarvestIQ" />
+    <meta name="application-name" content="HarvestIQ" />
+
+    <!-- Web Crawler & Indexing Directives -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <link rel="canonical" href="https://iom-future.github.io/harvestiq/" />
+
+    <!-- Regional & Geo SEO -->
+    <meta name="geo.region" content="NG-KN" />
+    <meta name="geo.placename" content="Kano, Kano State, Nigeria" />
+
+    <!-- Open Graph / Social Sharing -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://iom-future.github.io/harvestiq/" />
+    <meta property="og:locale" content="en_NG" />
+    <meta property="og:title" content="HarvestIQ | AI-Powered Food Supply Intelligence" />
+    <meta
+      property="og:description"
+      content="See the Supply Before It Moves. HarvestIQ turns fragmented food supply-chain data into actionable intelligence across Nigeria."
+    />
+    <meta property="og:site_name" content="HarvestIQ" />
+    <meta property="og:image" content="https://iom-future.github.io/harvestiq/og-preview.svg" />
+    <meta property="og:image:alt" content="HarvestIQ — AI-Powered Food Supply Intelligence Platform" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://iom-future.github.io/harvestiq/" />
+    <meta name="twitter:title" content="HarvestIQ | AI-Powered Food Supply Intelligence" />
+    <meta
+      name="twitter:description"
+      content="See the Supply Before It Moves. AI-powered food supply intelligence platform for wholesalers, distributors, producers, and retailers."
+    />
+    <meta name="twitter:image" content="https://iom-future.github.io/harvestiq/og-preview.svg" />
+    <meta name="twitter:image:alt" content="HarvestIQ — AI-Powered Food Supply Intelligence Platform" />
+
+    <!-- Google Fonts DNS Prefetch & Preconnect -->
+    <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Schema.org Structured Data (Organization, WebSite, SoftwareApplication, FAQPage) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://iom-future.github.io/harvestiq/#organization",
+            "name": "HarvestIQ",
+            "url": "https://iom-future.github.io/harvestiq/",
+            "logo": "https://iom-future.github.io/harvestiq/favicon.svg",
+            "slogan": "See the Supply Before It Moves.",
+            "description": "AI-powered food supply intelligence platform helping wholesalers, distributors, producers, and retailers anticipate demand, identify shortages, and manage surplus across Nigeria.",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "16 Murtala Mohammed Way, Nassarawa GRA",
+              "addressLocality": "Kano",
+              "addressRegion": "Kano State",
+              "postalCode": "700213",
+              "addressCountry": "NG"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://iom-future.github.io/harvestiq/#website",
+            "url": "https://iom-future.github.io/harvestiq/",
+            "name": "HarvestIQ",
+            "description": "See the Supply Before It Moves. Turning fragmented food supply-chain data into actionable intelligence.",
+            "inLanguage": "en",
+            "publisher": {
+              "@id": "https://iom-future.github.io/harvestiq/#organization"
+            }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "HarvestIQ",
+            "url": "https://iom-future.github.io/harvestiq/",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web-based",
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD",
+              "description": "Early Access Pilot Program"
+            },
+            "description": "HarvestIQ turns fragmented supply-chain data into actionable intelligence — helping food businesses anticipate demand, identify shortages, manage surplus, and make smarter decisions before problems occur.",
+            "creator": {
+              "@id": "https://iom-future.github.io/harvestiq/#organization"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is HarvestIQ?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "HarvestIQ is an AI-powered food supply intelligence platform designed to help businesses understand supply, demand, market conditions, and potential operational risks."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Who is HarvestIQ designed for?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The platform is designed for food producers, wholesalers, distributors, retailers, and organizations involved in food supply and distribution."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does HarvestIQ work?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "HarvestIQ analyzes available operational and external data to identify patterns, forecast future conditions, and generate actionable insights."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can HarvestIQ predict food prices?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The platform is designed to analyze market conditions and price trends. Predictions depend on available data, market conditions, and the specific products and regions being analyzed."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does HarvestIQ replace existing systems?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. HarvestIQ is intended to complement existing workflows and systems by providing additional intelligence and decision support."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is HarvestIQ currently available?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "HarvestIQ is currently being developed. Businesses interested in exploring the platform can join the early access program."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
   </head>
   <body class="bg-[#0A0D12] text-[#F4F6F7] antialiased selection:bg-[#D8A64A]/30 selection:text-[#F4F6F7]">
     <div id="root"></div>
+    <noscript>
+      <div style="max-width: 720px; margin: 40px auto; padding: 24px; font-family: sans-serif; color: #F4F6F7; background-color: #111821; border: 1px solid #273440;">
+        <h1>HarvestIQ — AI-Powered Food Supply Intelligence</h1>
+        <p>See the Supply Before It Moves. HarvestIQ turns fragmented food supply-chain data into actionable intelligence — helping businesses anticipate demand, identify shortages, manage surplus, and make smarter decisions across Nigeria.</p>
+        <p>Address: 16 Murtala Mohammed Way, Nassarawa GRA, Kano, Kano State, 700213, Nigeria.</p>
+        <p>Please enable JavaScript to experience the full interactive HarvestIQ platform.</p>
+      </div>
+    </noscript>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

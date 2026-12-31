@@ -325,3 +325,14 @@ export const FAQ_ITEMS = [
       'HarvestIQ is currently being developed. Businesses interested in exploring the platform can join the early access program.',
   },
 ];
+
+export const COMPANY_ADDRESS = {
+  street: '16 Murtala Mohammed Way, Nassarawa GRA',
+  city: 'Kano',
+  region: 'Kano State',
+  postalCode: '700213',
+  country: 'Nigeria',
+  countryCode: 'NG',
+  geoRegion: 'NG-KN',
+  formatted: '16 Murtala Mohammed Way, Nassarawa GRA, Kano, Kano State, 700213, Nigeria',
+};

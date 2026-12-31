@@ -1,4 +1,6 @@
+import { MapPin } from 'lucide-react';
 import { HarvestIQLogo } from './Logo';
+import { COMPANY_ADDRESS } from '../data/supplyData';
 
 const FOOTER_LINKS = [
   { label: 'Platform', href: '#platform' },
@@ -23,6 +25,10 @@ export default function Footer() {
               HarvestIQ is building intelligent tools to help food businesses make better decisions
               across the supply chain.
             </p>
+            <address className="not-italic pt-1 flex items-start gap-2 text-xs text-[#9AA8B5] leading-relaxed">
+              <MapPin className="w-3.5 h-3.5 text-[#D8A64A] shrink-0 mt-0.5" aria-hidden="true" />
+              <span>{COMPANY_ADDRESS.formatted}</span>
+            </address>
           </div>
 
           <nav

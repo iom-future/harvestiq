@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#0A0D12"/>
+  <defs>
+    <radialGradient id="hiq-amber-glow" cx="840" cy="250" r="460" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8A64A" stop-opacity="0.14"/>
+      <stop offset="0.65" stop-color="#D8A64A" stop-opacity="0.03"/>
+      <stop offset="1" stop-color="#0A0D12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="hiq-signal-glow" cx="240" cy="540" r="380" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72B89A" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#0A0D12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#hiq-amber-glow)"/>
+  <rect width="1200" height="630" fill="url(#hiq-signal-glow)"/>
+
+  <!-- Architectural Coordinate Grid -->
+  <g stroke="#273440" stroke-width="1" opacity="0.45">
+    <line x1="0" y1="90" x2="1200" y2="90"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="0" y1="360" x2="1200" y2="360"/>
+    <line x1="0" y1="450" x2="1200" y2="450"/>
+    <line x1="0" y1="540" x2="1200" y2="540"/>
+    <line x1="150" y1="0" x2="150" y2="630"/>
+    <line x1="300" y1="0" x2="300" y2="630"/>
+    <line x1="450" y1="0" x2="450" y2="630"/>
+    <line x1="600" y1="0" x2="600" y2="630"/>
+    <line x1="750" y1="0" x2="750" y2="630"/>
+    <line x1="900" y1="0" x2="900" y2="630"/>
+    <line x1="1050" y1="0" x2="1050" y2="630"/>
+  </g>
+
+  <!-- Outer Frame -->
+  <rect x="44" y="44" width="1112" height="542" rx="4" stroke="#273440" stroke-width="1.5"/>
+
+  <!-- Decorative Supply Corridor Graph (Right) -->
+  <g opacity="0.9">
+    <rect x="760" y="130" width="340" height="370" rx="3" fill="#111821" stroke="#273440" stroke-width="1.5"/>
+    <line x1="760" y1="172" x2="1100" y2="172" stroke="#273440" stroke-width="1"/>
+    <circle cx="784" cy="151" r="4" fill="#72B89A"/>
+    <text x="798" y="156" fill="#9AA8B5" font-family="'IBM Plex Mono', monospace" font-size="12" letter-spacing="1.5">CORRIDOR TELEMETRY · NG</text>
+
+    <path d="M950 218 Q905 256 875 298" stroke="#72B89A" stroke-width="2" fill="none"/>
+    <path d="M950 218 Q998 255 1025 302" stroke="#72B89A" stroke-width="2" fill="none"/>
+    <path d="M875 298 Q912 342 935 376" stroke="#D8A64A" stroke-width="2" fill="none"/>
+    <path d="M1025 302 Q980 344 935 376" stroke="#72B89A" stroke-width="2" fill="none"/>
+    <path d="M875 298 Q838 370 818 438" stroke="#D8A64A" stroke-width="2" fill="none"/>
+    <path d="M935 376 Q975 415 1005 446" stroke="#D8A64A" stroke-width="2" fill="none"/>
+
+    <circle cx="950" cy="218" r="11" fill="#72B89A" fill-opacity="0.18"/>
+    <circle cx="950" cy="218" r="5" fill="#0A0D12" stroke="#72B89A" stroke-width="2.5"/>
+    <text x="964" y="222" fill="#F4F6F7" font-family="'IBM Plex Mono', monospace" font-size="12">Kano</text>
+
+    <circle cx="875" cy="298" r="5" fill="#0A0D12" stroke="#D8A64A" stroke-width="2.5"/>
+    <text x="888" y="302" fill="#9AA8B5" font-family="'IBM Plex Mono', monospace" font-size="11">Kaduna</text>
+
+    <circle cx="1025" cy="302" r="5" fill="#0A0D12" stroke="#72B89A" stroke-width="2.5"/>
+    <text x="1036" y="306" fill="#9AA8B5" font-family="'IBM Plex Mono', monospace" font-size="11">Jos</text>
+
+    <circle cx="935" cy="376" r="5" fill="#0A0D12" stroke="#9AA8B5" stroke-width="2.5"/>
+    <text x="948" y="380" fill="#9AA8B5" font-family="'IBM Plex Mono', monospace" font-size="11">Abuja</text>
+
+    <circle cx="818" cy="438" r="5" fill="#0A0D12" stroke="#D8A64A" stroke-width="2.5"/>
+    <text x="831" y="442" fill="#F4F6F7" font-family="'IBM Plex Mono', monospace" font-size="11">Lagos</text>
+
+    <circle cx="1005" cy="446" r="5" fill="#0A0D12" stroke="#D8A64A" stroke-width="2.5"/>
+    <text x="1018" y="450" fill="#F4F6F7" font-family="'IBM Plex Mono', monospace" font-size="11">PH</text>
+  </g>
+
+  <!-- HarvestIQ Brand Mark -->
+  <g transform="translate(96, 128) scale(2.1)">
+    <rect x="1" y="1" width="30" height="30" rx="2" fill="#111821" stroke="#273440" stroke-width="1.25"/>
+    <path d="M8 23V11M16 23V14.5M24 23V9.5" stroke="#273440" stroke-width="1.75" stroke-linecap="square"/>
+    <path d="M8 19L16 14L24 9.5" stroke="#D8A64A" stroke-width="1.85" stroke-linecap="square"/>
+    <circle cx="8" cy="19" r="2" fill="#F4F6F7"/>
+    <circle cx="16" cy="14" r="2" fill="#D8A64A"/>
+    <circle cx="24" cy="9.5" r="2.2" fill="#72B89A"/>
+  </g>
+
+  <!-- Brand Wordmark & Eyebrow -->
+  <text x="180" y="164" fill="#F4F6F7" font-family="'Space Grotesk', system-ui, sans-serif" font-size="38" font-weight="700" letter-spacing="-0.5">Harvest<tspan fill="#D8A64A">IQ</tspan></text>
+  <text x="182" y="190" fill="#D8A64A" font-family="'IBM Plex Mono', monospace" font-size="13" font-weight="500" letter-spacing="3">FOOD SUPPLY INTELLIGENCE</text>
+
+  <!-- Core Value Proposition -->
+  <text x="96" y="295" fill="#F4F6F7" font-family="'Space Grotesk', system-ui, sans-serif" font-size="48" font-weight="600" letter-spacing="-1">See the Supply</text>
+  <text x="96" y="352" fill="#F4F6F7" font-family="'Space Grotesk', system-ui, sans-serif" font-size="48" font-weight="600" letter-spacing="-1">Before It Moves.</text>
+
+  <text x="96" y="410" fill="#9AA8B5" font-family="'Inter', system-ui, sans-serif" font-size="21" font-weight="400">Predictive supply, demand, and corridor risk intelligence</text>
+  <text x="96" y="440" fill="#9AA8B5" font-family="'Inter', system-ui, sans-serif" font-size="21" font-weight="400">for food wholesalers, distributors, producers, and retailers.</text>
+
+  <!-- Badge -->
+  <rect x="96" y="484" width="236" height="44" rx="2" fill="#D8A64A"/>
+  <text x="214" y="512" fill="#0A0D12" font-family="'Space Grotesk', system-ui, sans-serif" font-size="15" font-weight="700" text-anchor="middle" letter-spacing="0.5">EARLY ACCESS PILOT</text>
+</svg>
